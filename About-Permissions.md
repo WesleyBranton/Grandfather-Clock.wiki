@@ -1,4 +1,7 @@
 Some users have asked about why some of my add-ons have certain permissions. Some of the permissions listed on the Firefox Add-ons website look very scary, like the Access your data for all websites permission used by many add-ons. In the interest of full transparency, the permissions used by this extension are detailed below:
 
+## Store unlimited amount of client-side data
+By default, Firefox limits the amount of data that an add-on can store. The storage limitation is sufficient for most add-ons that are just saving settings, but this add-on needs to be able to store audio files that can be added by the user for custom chimes. Because most users will be adding files that are over the storage limitation, this add-on needs permission to store an unlimited amount of data on your browser.
+
 ## Access browser activity during navigation
 Many users reported that certain situations like putting their computer to sleep or changing their computer time would cause the chime to sound at the incorrect time or not at all. To fix this problem, the add-on now has a built-in check that it runs periodically to ensure that the alarm is still set for a valid time. To ensure that this test is run frequently, it's run every time you navigate on a website in Firefox (reload a page, click a link, etc). In order to be able to start the check, the add-on needs to be able to see when you are navigating. No data is collected or used from the pages that you visit. It simply triggers the test.
