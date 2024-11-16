@@ -6,7 +6,7 @@ Often times this issue is a result of a misconfigured time on your computer. Che
 Your operating system's support website will have more information on how to change these settings. These steps will vary by operating system and version.
 
 ## Manually change your timezone
-In version 2.0 of the Grandfather Fox add-on, a timezone setting was added to the add-on to help users fix timezone issues. By default, this setting will be set to "Use System Settings". If the timezone is not being detected correctly, you can manually change your timezone to any of the areas provided in the drop-down menu for that setting.
+In version 2.0 of the Grandfather Clock add-on, a timezone setting was added to the add-on to help users fix timezone issues. By default, this setting will be set to "Use System Settings". If the timezone is not being detected correctly, you can manually change your timezone to any of the areas provided in the drop-down menu for that setting.
 
 ## Firefox advanced privacy settings
 Firefox provides some functionality to prevent a practice called "Browser Fingerprinting". This is when websites attempt to collect enough information about your system (browser, timezone, language, screen size, etc) to be able to uniquely identify you from other users of that website.
