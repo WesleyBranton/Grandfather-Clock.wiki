@@ -1,4 +1,4 @@
-Welcome to the Grandfather Fox wiki!
+Welcome to the Grandfather Clock wiki!
 
 ## Features
 - [[Use custom audio]]
