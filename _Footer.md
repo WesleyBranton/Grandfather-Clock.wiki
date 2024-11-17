@@ -1,1 +1,1 @@
-[Support this project](https://www.paypal.me/wbrantonaddons)
+[Support this project](https://www.paypal.me/wbrantonaddons) - [Privacy Policy](https://addons.wesleybranton.com/addon/grandfather-clock/privacy/)
