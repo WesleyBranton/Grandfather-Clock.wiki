@@ -9,6 +9,8 @@ Your operating system's support website will have more information on how to cha
 In version 2.0 of the Grandfather Clock add-on, a timezone setting was added to the add-on to help users fix timezone issues. By default, this setting will be set to "Use System Settings". If the timezone is not being detected correctly, you can manually change your timezone to any of the areas provided in the drop-down menu for that setting.
 
 ## Firefox advanced privacy settings
+> **NOTE:** This section only applies to Firefox users.
+
 Firefox provides some functionality to prevent a practice called "Browser Fingerprinting". This is when websites attempt to collect enough information about your system (browser, timezone, language, screen size, etc) to be able to uniquely identify you from other users of that website.
 
 The advanced `privacy.resistFingerprinting` option that can be found on Firefox's `about:config` page prevents the add-on from properly detecting your timezone, which will cause the incorrect chime to play. <!--This setting can be disabled by following these steps:-->Currently, the only way to prevent this is to disable this setting by following these steps:
@@ -18,6 +20,6 @@ The advanced `privacy.resistFingerprinting` option that can be found on Firefox'
 3. Change the `privacy.resistFingerprinting` preference value to `false`.
 4. Restart Firefox.
 
-When Firefox restarts, the Grandfather Fox add-on should be able to detect the correct timezone.
+When Firefox restarts, the Grandfather Clock add-on should be able to detect the correct timezone.
 
 > **IMPORTANT:** Disabling the fingerprinting protection in Firefox may compromise your privacy online. This should only be done if you are willing to accept the risks.

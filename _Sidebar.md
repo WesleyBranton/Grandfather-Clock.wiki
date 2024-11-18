@@ -1,0 +1,10 @@
+- **Getting started**
+  - [[Installing add-on|Installation]]
+  - [[Configuring your settings|Settings Overview]]
+  - [[Using custom audio|Use custom audio]]
+  - [[Stopping chimes from the toolbar]]
+- **Troubleshooting**
+  - [[Chimes are playing at the wrong time|Wrong hour chime played]]
+  - [[Chimes are not playing for the correct hour|Wrong hour chime played]]
+- **Contributing**
+  - [How you can help](https://github.com/WesleyBranton/Grandfather-Clock/blob/main/CONTRIBUTING.md)

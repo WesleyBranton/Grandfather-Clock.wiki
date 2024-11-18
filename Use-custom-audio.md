@@ -4,7 +4,7 @@ Select "Custom" from the "Chime sound" drop-down menu to enable custom chimes. T
 
 **If an hour has no audio file attached to it, no chime will be played on that hour.**
 
-Once a chime is added, a copy of the file is saved to the browser's storage. Any changes made to the audio file will not be applied to the chime in Firefox. You will need to remove the chime using the grey "Remove" button and add the file again to apply the new audio changes.
+Once a chime is added, a copy of the file is saved to the browser's storage. Any changes made to the audio file will not be applied to the chime in your browser. You will need to remove the chime using the grey "Remove" button and add the file again to apply the new audio changes.
 
 ## File Restrictions
 Internet browsers currently only support audio in MP3 format. The audio file can be any duration, but the file must be smaller than 5MB in size.
