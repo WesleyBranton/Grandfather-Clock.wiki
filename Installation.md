@@ -10,10 +10,11 @@ When installing the add-on, you may be required to grant the add-on some permiss
 <a href="https://chromewebstore.google.com/detail/grandfather-clock/gmfbemfkndmmcfddddncahckaidjoafc" target="_blank">
   <img src="https://github.com/WesleyBranton/Grandfather-Clock/blob/main/.github/chrome.png" alt="Available in the Chrome Web Store">
 </a>
-<!--<a href="" target="_blank">
+<a href="https://microsoftedge.microsoft.com/addons/detail/albiakgjpaikibhaknhnpaeaagnhahmn" target="_blank">
   <img src="https://github.com/WesleyBranton/Grandfather-Clock/blob/main/.github/edge.png" alt="Get it from Microsoft">
-</a>-->
+</a>
 
 ## Download links
 * [Chrome Web Store](https://chromewebstore.google.com/detail/grandfather-clock/gmfbemfkndmmcfddddncahckaidjoafc)
+* [Microsoft Store](https://microsoftedge.microsoft.com/addons/detail/albiakgjpaikibhaknhnpaeaagnhahmn)
 * [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/grandfather-clock/)
